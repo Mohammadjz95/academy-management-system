@@ -1,39 +1,22 @@
-
 # Academy Management System
 
 A Python-based Academy Management System designed to manage the main operations of an educational academy.
 
 ## Features
 
-### Student Management
-- Add new students
-- View all students
-- Search students by name
-- Update student information
-- Delete students
-
-### Teacher Management
-- Register teachers
-- View teacher information
-- Store teaching specializations
-
-### Course Management
-- Create courses
-- Assign teachers to courses
-- Manage course information
-
-### Enrollment Management
-- Register students in courses
-- View course enrollments
-
-### Financial Management
-- Record student payments
-- Generate a basic financial report
-- Calculate total income and payment count
-
-### Attendance Management
-- Record student attendance
-- Track attendance status
+- **Student Management:** Create, view, retrieve, and delete student records.
+- **Teacher Management:** Create and list teacher records.
+- **Course Management:** Create and list courses.
+- **Enrollment Management:** Register students in courses and view enrollment records.
+- **Payment Management:** Record student payments.
+- **Financial Reporting:** Generate a basic financial report.
+- **Attendance Management:** Record student attendance.
+- **Desktop Application:** Basic graphical interface for student management.
+- **RESTful API:** Structured API endpoints for academy operations.
+- **API Documentation:** Interactive documentation powered by Swagger UI.
+- **Database:** SQLite database with relational tables and foreign key constraints.
+- **Input Validation:** Data validation using Pydantic.
+- **Automated Testing:** API tests using Pytest and FastAPI TestClient.
 
 ## Technologies
 
@@ -77,13 +60,13 @@ academy_management/
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Mohammadjz95/academy-management-system.git
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd academy_management
+cd academy-management-system
 ```
 
 Install dependencies:
@@ -98,7 +81,9 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Open the API documentation:
+## Open the API Documentation
+
+After starting the API, open the following address in your browser:
 
 ```text
 http://127.0.0.1:8000/docs
@@ -118,13 +103,21 @@ pytest -v
 
 ## Database
 
-The application uses SQLite.
+The application uses SQLite as its database.
 
 The database file is created automatically when the application initializes.
 
 ## Project Status
 
-Initial development version. Features, integration and automated tests are subject to verification.
+The project is currently in its initial development stage.
+
+Core features have been implemented, including student, teacher, course, enrollment, payment, and attendance management through the API.
+
+A basic desktop interface is available for student management.
+
+Automated API tests are included using Pytest and FastAPI TestClient.
+
+Further improvements and additional features are planned.
 
 ## Author
 
